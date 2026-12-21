@@ -1,0 +1,13 @@
+name = "Kabelnest Create"
+author = "Mechanoo"
+version = "0.1.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "a225c0368d09bcf1916e63d7365f7e6d96dbe022b61849676b9277221a756602"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

@@ -1,0 +1,13 @@
+name = "Swinging Lanterns & More"
+filename = "swinginglanterns-neoforge-1.21.1-2.1.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/3IOcW74j/versions/oK9Ud5sL/swinginglanterns-neoforge-1.21.1-2.1.5.jar"
+hash-format = "sha512"
+hash = "9faad48f89a837d1a0b8ea7380c7208566f4e82116df23a82916534bb2b9ec6a0f1f2db05ac190be484620e9438f7546bd60c5c376b9dffda393243b3bdc7f05"
+
+[update]
+[update.modrinth]
+mod-id = "3IOcW74j"
+version = "oK9Ud5sL"
