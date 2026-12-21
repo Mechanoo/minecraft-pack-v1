@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/vanillabackport-common.toml"
+hash = "ffb85e497688ddcec0c0f3898d172737422edbdb63273a137e312ac0ddee7d77"
+
+[[files]]
 file = "mods/3dskinlayers.pw.toml"
 hash = "223115b512f729b12c4605178f9c5d831ef9c697d168410b31a280442f440457"
 metafile = true
