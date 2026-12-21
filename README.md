@@ -7,8 +7,9 @@ Modrinth or CurseForge and is pinned by hash in `index.toml` / `mods/*.pw.toml`.
 
 1. Prism Launcher: *Add Instance* -> Minecraft **1.21.1**, mod loader **NeoForge 21.1.268**.
 2. Download `packwiz-installer-bootstrap.jar` from
-   https://github.com/packwiz/packwiz-installer-bootstrap/releases (latest) and put it into the instance's
-   `minecraft` folder (*Edit -> Folder*).
+   https://github.com/packwiz/packwiz-installer-bootstrap/releases (latest, only from there) and put it into the
+   instance's `minecraft` folder (right-click the instance -> *Folder*, then into `minecraft`; Java 21 is picked
+   by Prism automatically).
 3. *Edit -> Settings -> Custom commands*, tick it, set **Pre-launch command** to:
 
    ```
@@ -16,7 +17,8 @@ Modrinth or CurseForge and is pinned by hash in `index.toml` / `mods/*.pw.toml`.
    ```
 
 4. *Edit -> Settings -> Memory*: max 6-8 GB.
-5. Start. The installer downloads/updates all mods before every launch.
+5. Start. The first launch opens a packwiz window that downloads all mods (confirm it if asked); after that it
+   only updates changed mods before every launch.
 
 ## Joining
 
