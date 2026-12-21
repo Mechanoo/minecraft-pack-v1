@@ -9,7 +9,7 @@ Modrinth or CurseForge and is pinned by hash in `index.toml` / `mods/*.pw.toml`.
 2. Paste this link and click OK:
 
    ```
-   https://github.com/Mechanoo/minecraft-pack-v1/raw/main/prism/Kabelnest-Create.zip
+   https://raw.githubusercontent.com/Mechanoo/minecraft-pack-v1/main/prism/Kabelnest-Create.zip
    ```
 
 3. Start the instance. The first launch opens a packwiz window that downloads all mods; every later launch
