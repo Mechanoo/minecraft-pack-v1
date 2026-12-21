@@ -1,4 +1,4 @@
-# Kabelnest Create (Minecraft 1.21.1, NeoForge)
+# Kabelnest Magic (Minecraft 1.21.1, NeoForge)
 
 Mod pack for the Kabelnest server. Defined with [packwiz](https://packwiz.infra.link/); every mod comes from
 Modrinth or CurseForge and is pinned by hash in `index.toml` / `mods/*.pw.toml`.
@@ -9,7 +9,7 @@ Modrinth or CurseForge and is pinned by hash in `index.toml` / `mods/*.pw.toml`.
 2. Paste this link and click OK:
 
    ```
-   https://raw.githubusercontent.com/Mechanoo/minecraft-pack-v1/main/prism/Kabelnest-Create.zip
+   https://raw.githubusercontent.com/Mechanoo/minecraft-pack-v1/main/prism/Kabelnest-Magic.zip
    ```
 
 3. Start the instance. The first launch opens a packwiz window that downloads all mods; every later launch

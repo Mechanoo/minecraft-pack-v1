@@ -1,0 +1,13 @@
+name = "Christmas Land Extras"
+filename = "christmas_land_extras-1.5.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/BXOoeNRr/versions/57QVKRJ0/christmas_land_extras-1.5.0-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "9aa628f1d79f71f647e5b1f23637a6c492991078f7efa594b0efe08f751c55ff56ebb6ffe8b10551d40d139d57ed8378187ee6bb69cfc852e8dee09d4fe88755"
+
+[update]
+[update.modrinth]
+mod-id = "BXOoeNRr"
+version = "57QVKRJ0"
