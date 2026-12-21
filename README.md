@@ -13,10 +13,11 @@ Modrinth or CurseForge and is pinned by hash in `index.toml` / `mods/*.pw.toml`.
    ```
 
 3. Start the instance. The first launch opens a packwiz window that downloads all mods; every later launch
-   only updates what changed. Java 21 is picked by Prism automatically, memory is preset to 8 GB.
+   only updates what changed. Java 21 is picked by Prism automatically, memory is preset to 6 GB
+   (*Edit -> Settings -> Memory* to change it). Starting needs internet (the update check runs first).
 
-The instance runs `packwiz-installer-bootstrap.jar` (official release v0.0.3,
-https://github.com/packwiz/packwiz-installer-bootstrap) as pre-launch command with this pack's
+The instance runs `packwiz-installer-bootstrap.jar` v0.0.3 with `packwiz-installer.jar` v0.5.14 (both official
+GitHub releases, bundled and pinned by sha256, no self-update) as pre-launch command with this pack's
 `pack.toml`.
 
 ## Manual setup (if the import fails)
