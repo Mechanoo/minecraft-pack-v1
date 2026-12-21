@@ -3,22 +3,35 @@
 Mod pack for the Kabelnest server. Defined with [packwiz](https://packwiz.infra.link/); every mod comes from
 Modrinth or CurseForge and is pinned by hash in `index.toml` / `mods/*.pw.toml`.
 
-## Setup in Prism Launcher (one time)
+## Install in Prism Launcher (one link)
 
-1. Prism Launcher: *Add Instance* -> Minecraft **1.21.1**, mod loader **NeoForge 21.1.268**.
+1. Prism Launcher: *Add Instance* -> *Import*.
+2. Paste this link and click OK:
+
+   ```
+   https://github.com/Mechanoo/minecraft-pack-v1/raw/main/prism/Kabelnest-Create.zip
+   ```
+
+3. Start the instance. The first launch opens a packwiz window that downloads all mods; every later launch
+   only updates what changed. Java 21 is picked by Prism automatically, memory is preset to 8 GB.
+
+The instance runs `packwiz-installer-bootstrap.jar` (official release v0.0.3,
+https://github.com/packwiz/packwiz-installer-bootstrap) as pre-launch command with this pack's
+`pack.toml`.
+
+## Manual setup (if the import fails)
+
+1. *Add Instance* -> Minecraft **1.21.1**, mod loader **NeoForge 21.1.268**.
 2. Download `packwiz-installer-bootstrap.jar` from
-   https://github.com/packwiz/packwiz-installer-bootstrap/releases (latest, only from there) and put it into the
-   instance's `minecraft` folder (right-click the instance -> *Folder*, then into `minecraft`; Java 21 is picked
-   by Prism automatically).
+   https://github.com/packwiz/packwiz-installer-bootstrap/releases (only from there) into the instance's
+   `minecraft` folder (right-click the instance -> *Folder*, then into `minecraft`).
 3. *Edit -> Settings -> Custom commands*, tick it, set **Pre-launch command** to:
 
    ```
    "$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/Mechanoo/minecraft-pack-v1/main/pack.toml
    ```
 
-4. *Edit -> Settings -> Memory*: max 6-8 GB.
-5. Start. The first launch opens a packwiz window that downloads all mods (confirm it if asked); after that it
-   only updates changed mods before every launch.
+4. *Edit -> Settings -> Memory*: max 6-8 GB, then start.
 
 ## Joining
 
