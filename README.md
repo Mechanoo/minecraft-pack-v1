@@ -48,8 +48,10 @@ multiplayer list, with *Server Resource Packs* set to **Disabled**; keep it that
 - **Far view**: Voxy shows the land far beyond the render distance, with or without shaders. The server sends it
   while you play, so the horizon fills up during the first minutes. Keep the normal render distance at 10-12.
   Off / distance: *Options -> Video Settings -> Voxy*. It needs a graphics card with OpenGL 4.6.
-- Shaders: Complementary Reimagined is included but off. *Options -> Video Settings -> Shader Packs* turns it on
-  (needs a decent graphics card).
+- **3D map**: F4 opens the land you have seen as a 3D map (middle click switches between 2D and 3D, drag with the
+  middle button to turn it). M is the normal map.
+- Shaders: O opens the list, Complementary Reimagined is a good start (needs a decent graphics card). The pack sets
+  both Complementary packs to a fast preset; *Shader Pack Settings -> Profile* gives more quality for fewer frames.
 - Fresh Animations (animated mobs and players), the Christmas interface and the Christmas chests are always active.
 - Keys: the pack sets a layout without conflicts once, on the first start. Keys you changed yourself stay. All keys
   (emotes, Combat Roll, ParCool, spells, ...) are in *Options -> Controls*.

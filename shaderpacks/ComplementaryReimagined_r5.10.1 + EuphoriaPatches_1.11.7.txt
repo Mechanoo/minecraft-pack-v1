@@ -1,0 +1,9 @@
+# Kabelnest preset: about 1.4x the frames of the pack's HIGH profile at the same look. Change it in the game with O;
+# the updater does not touch this file again once it is on your PC.
+SHADOW_QUALITY=1
+shadowDistance=96.0
+LIGHTSHAFT_QUALI_DEFINE=0
+BLOCK_REFLECT_QUALITY=1
+WATER_REFLECT_QUALITY=1
+CLOUD_QUALITY=1
+ENTITY_SHADOW=-1

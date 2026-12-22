@@ -1,0 +1,3 @@
+# Voxy Map writes its other settings below this one. The updater does not touch this file again.
+[ui]
+	showStartNotice = false

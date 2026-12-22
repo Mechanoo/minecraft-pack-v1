@@ -1,0 +1,13 @@
+name = "Voxy Map"
+filename = "voxy-map-0.6.5-1.21.1-neoforge.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "110479935a5f32f8148fcc5032b8706c3dbb0141"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10321768
+project-id = 1795822

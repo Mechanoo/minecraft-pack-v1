@@ -1,13 +1,13 @@
 name = "Lithosphere"
-filename = "lithosphere-1.6.jar"
+filename = "lithosphere-1.9.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/iv9jp2k9/versions/zDWIbSdr/lithosphere-1.6.jar"
+url = "https://cdn.modrinth.com/data/iv9jp2k9/versions/U5WCfdKO/lithosphere-1.9.jar"
 hash-format = "sha512"
-hash = "8b61df3581e442e99264f8e972f95bf185e8cc6b0e79f2aa5eb3b18b181753987dd76aceddafab61efbe314a6c66b1a32da4a8ead9cf2aa70b0ae5467b0a2301"
+hash = "7dc6b4d03091c63dcaf238948120236c72c67167516ae0148c31d371e7d8776c6e62da5e6e8549397b20f78c39f8a4f4c77057eecf4bf135c1bf8da574b0444a"
 
 [update]
 [update.modrinth]
 mod-id = "iv9jp2k9"
-version = "zDWIbSdr"
+version = "U5WCfdKO"
