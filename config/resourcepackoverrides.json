@@ -2,16 +2,34 @@
   "schema_version": "1",
   "failed_reloads_per_session": 5,
   "default_packs": [
+    "file/FA+Player-v1.1.zip",
     "file/FA+All_Extensions-v1.10.3.zip",
-    "file/FreshAnimations_v1.11.2_1.20+.zip"
+    "file/FreshAnimations_v1.11.2_1.20+.zip",
+    "file/ChristmasChestAllYear_1.21_v34.1.zip",
+    "file/FrostGlass-Christmas-1.21.1-bis-26.3-Light-v5.0.zip"
   ],
   "pack_overrides": {
+    "file/FA+Player-v1.1.zip": {
+      "required": true,
+      "default_position": "TOP",
+      "force_compatible": true
+    },
     "file/FA+All_Extensions-v1.10.3.zip": {
       "required": true,
       "default_position": "TOP",
       "force_compatible": true
     },
     "file/FreshAnimations_v1.11.2_1.20+.zip": {
+      "required": true,
+      "default_position": "TOP",
+      "force_compatible": true
+    },
+    "file/ChristmasChestAllYear_1.21_v34.1.zip": {
+      "required": true,
+      "default_position": "TOP",
+      "force_compatible": true
+    },
+    "file/FrostGlass-Christmas-1.21.1-bis-26.3-Light-v5.0.zip": {
       "required": true,
       "default_position": "TOP",
       "force_compatible": true

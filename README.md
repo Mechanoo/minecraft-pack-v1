@@ -1,7 +1,8 @@
 # Kabelnest Magic (Minecraft 1.21.1, NeoForge)
 
 Mod pack for the Kabelnest server. Defined with [packwiz](https://packwiz.infra.link/); every mod comes from
-Modrinth or CurseForge and is pinned by hash in `index.toml` / `mods/*.pw.toml`.
+Modrinth or CurseForge and is pinned by hash in `index.toml` / `mods/*.pw.toml`. Two small mods are our own
+(`kabelnest-voice`, `kabelnest-music`).
 
 ## Install in Prism Launcher (one link)
 
@@ -41,7 +42,19 @@ multiplayer list, with *Server Resource Packs* set to **Disabled**; keep it that
 
 ## Good to know
 
+- **Voice chat**: push to talk is the default. Pick your microphone and the keys once: *Options -> Controls* (search
+  "voice") and the voice chat menu. Players hear you within 48 blocks, groups work at any distance. It runs over the
+  normal game connection, nobody has to open a port.
+- **Far view**: Voxy shows the land far beyond the render distance, with or without shaders. The server sends it
+  while you play, so the horizon fills up during the first minutes. Keep the normal render distance at 10-12.
+  Off / distance: *Options -> Video Settings -> Voxy*. It needs a graphics card with OpenGL 4.6.
 - Shaders: Complementary Reimagined is included but off. *Options -> Video Settings -> Shader Packs* turns it on
   (needs a decent graphics card).
-- Fresh Animations (animated mobs) is always active.
-- Combat Roll has its own key, see *Options -> Controls* (searchable).
+- Fresh Animations (animated mobs and players), the Christmas interface and the Christmas chests are always active.
+- Emotes, Combat Roll and ParCool have their own keys, see *Options -> Controls*.
+
+## Credits
+
+Christmas music: Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0
+(http://creativecommons.org/licenses/by/4.0/). Loudness adjusted, converted to Ogg Vorbis. Titles: see `CREDITS.txt`
+in `mods/kabelnest-music-1.0.0.jar`.
