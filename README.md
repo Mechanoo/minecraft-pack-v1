@@ -36,5 +36,12 @@ GitHub releases, bundled and pinned by sha256, no self-update) as pre-launch com
 
 ## Joining
 
-Server: `mc.kabelnest.de` (whitelist only, ask Mechanoo).
-Set *Server Resource Packs* to **Disabled** in the server list entry.
+Click **Join Server** in the main menu (`mc.kabelnest.de`, whitelist only, ask Mechanoo). The server is also in the
+multiplayer list, with *Server Resource Packs* set to **Disabled**; keep it that way.
+
+## Good to know
+
+- Shaders: Complementary Reimagined is included but off. *Options -> Video Settings -> Shader Packs* turns it on
+  (needs a decent graphics card).
+- Fresh Animations (animated mobs) is always active.
+- Combat Roll has its own key, see *Options -> Controls* (searchable).

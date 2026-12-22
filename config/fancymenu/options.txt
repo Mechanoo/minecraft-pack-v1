@@ -1,0 +1,20 @@
+
+##[customization]
+
+B:modpack_mode = 'true';
+B:show_customization_overlay = 'false';
+
+
+##[tutorial]
+
+B:show_welcome_screen = 'false';
+
+
+##[general]
+
+B:play_vanilla_menu_music = 'true';
+
+
+##[dev]
+
+B:mcp_server_enabled = 'false';

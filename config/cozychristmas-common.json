@@ -1,0 +1,187 @@
+{
+  "krampus": {
+    "sack_cooldown": 240,
+    "summon_goblins": 2,
+    "clears_karma": true,
+    "visits": {
+      "chance": 0.08,
+      "cooldown_days": 3,
+      "min_distance": 16,
+      "max_distance": 24,
+      "enabled": true,
+      "season_only": true,
+      "karma_at_most": -70,
+      "check_ticks": 600
+    },
+    "lash_range": 8.0,
+    "lash_cooldown": 70,
+    "sack_ticks": 40,
+    "speed": 0.3,
+    "lash_damage": 6.0,
+    "lash_min_range": 3.0,
+    "health": 200.0,
+    "armor": 6.0,
+    "attack_damage": 9.0
+  },
+  "food": {
+    "chestnut_chance": 0.02,
+    "chestnut_leaves": [
+      "minecraft:dark_oak_leaves"
+    ]
+  },
+  "tree": {
+    "height": 24,
+    "present_radius": 3,
+    "max_presents": 3,
+    "season_only": true,
+    "min_ornaments": 6,
+    "reach": 5
+  },
+  "citrus": {
+    "grow_chance": 0.15,
+    "min_fruit": 1,
+    "max_fruit": 3,
+    "wild_trees": true
+  },
+  "goblins": {
+    "present_goblin": {
+      "steals": true,
+      "spawn_weight": 6,
+      "min_group": 1,
+      "max_group": 2,
+      "health": 14.0,
+      "attack_damage": 2.0,
+      "speed": 0.32
+    },
+    "gingerbread_man": {
+      "health": 6.0,
+      "attack_damage": 2.0,
+      "speed": 0.36,
+      "soggy": true
+    }
+  },
+  "stockings": {
+    "season_only": true,
+    "coal_min": 1,
+    "coal_max": 3
+  },
+  "evil_snowman": {
+    "min_group": 1,
+    "max_group": 2,
+    "ice_snowball": {
+      "damage": 2.0,
+      "slowness_ticks": 80,
+      "slowness_amplifier": 0,
+      "chill_ticks": 60
+    },
+    "heat_radius": 2,
+    "leaves_snow": true,
+    "spawn_weight": 20,
+    "throw_interval": 30,
+    "throw_range": 12.0,
+    "fire_multiplier": 3.0,
+    "health": 16.0,
+    "speed": 0.25
+  },
+  "toasty_set": {
+    "keeps_warm": true,
+    "snow_speed_bonus": 0.1
+  },
+  "workshop": {
+    "santa": {
+      "alarm_radius": 32,
+      "nice_discount": 0.25,
+      "daily_gifts": true,
+      "snowy_spirit_guards": 2,
+      "health": 80.0,
+      "attack_damage": 8.0,
+      "speed": 0.3,
+      "anger_ticks": 1200
+    },
+    "elf": {
+      "health": 12.0,
+      "speed": 0.3,
+      "work_range": 10
+    },
+    "sleigh": {
+      "flies": true,
+      "capacity": 24
+    }
+  },
+  "reindeer": {
+    "spawn_weight": 2,
+    "min_group": 2,
+    "max_group": 3,
+    "jump_strength": 0.6,
+    "tame_chance": 0.33,
+    "climb_speed": 0.3,
+    "health": 24.0,
+    "speed": 0.25,
+    "flight": "season",
+    "fly_speed": 0.07
+  },
+  "season": {
+    "source": "real_date",
+    "season": {
+      "start": "01-01",
+      "end": "12-31"
+    },
+    "workshop_delivery": {
+      "start": "12-24",
+      "end": "12-25"
+    },
+    "serene_seasons": {
+      "sub_seasons": [
+        "early_winter",
+        "mid_winter"
+      ],
+      "delivery_sub_season": "mid_winter",
+      "delivery_days": 2
+    }
+  },
+  "karma": {
+    "steal_present": -15,
+    "feed_reindeer": 1,
+    "return_stolen": 3,
+    "hurt_cooldown_ticks": 40,
+    "gift_given": 3,
+    "naughty_below": -30,
+    "hurt_protected": -2,
+    "kill_protected": -10,
+    "decay_per_day": 1,
+    "nice_above": 30
+  },
+  "presents": {
+    "warning_radius": 3.0,
+    "boom": {
+      "radius": 3.0,
+      "knockback": 1.0,
+      "breaks_blocks": false,
+      "min_damage": 4.0,
+      "max_damage": 6.0
+    },
+    "snow": {
+      "min_distance": 16,
+      "max_distance": 40,
+      "spacing": 32,
+      "enabled": true,
+      "interval_ticks": 1200,
+      "chance": 0.08
+    },
+    "nice": {
+      "loot": 80,
+      "coal": 10,
+      "boom": 10
+    },
+    "neutral": {
+      "loot": 60,
+      "coal": 20,
+      "boom": 20
+    },
+    "naughty": {
+      "loot": 30,
+      "coal": 40,
+      "boom": 30
+    }
+  }
+}
