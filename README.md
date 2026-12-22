@@ -1,8 +1,8 @@
 # Kabelnest Magic (Minecraft 1.21.1, NeoForge)
 
 Mod pack for the Kabelnest server. Defined with [packwiz](https://packwiz.infra.link/); every mod comes from
-Modrinth or CurseForge and is pinned by hash in `index.toml` / `mods/*.pw.toml`. Two small mods are our own
-(`kabelnest-voice`, `kabelnest-music`).
+Modrinth or CurseForge and is pinned by hash in `index.toml` / `mods/*.pw.toml`. Three small mods are our own
+(`kabelnest-voice`, `kabelnest-music`, `kabelnest-keys`).
 
 ## Install in Prism Launcher (one link)
 
@@ -51,7 +51,8 @@ multiplayer list, with *Server Resource Packs* set to **Disabled**; keep it that
 - Shaders: Complementary Reimagined is included but off. *Options -> Video Settings -> Shader Packs* turns it on
   (needs a decent graphics card).
 - Fresh Animations (animated mobs and players), the Christmas interface and the Christmas chests are always active.
-- Emotes, Combat Roll and ParCool have their own keys, see *Options -> Controls*.
+- Keys: the pack sets a layout without conflicts once, on the first start. Keys you changed yourself stay. All keys
+  (emotes, Combat Roll, ParCool, spells, ...) are in *Options -> Controls*.
 
 ## Credits
 
