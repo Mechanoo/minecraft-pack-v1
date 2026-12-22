@@ -875,6 +875,7 @@ metafile = true
 [[files]]
 file = "servers.dat"
 hash = "200d0fc8e3f2f5417d871d8092a818b9d0d40d257a166216fed3e89a6c5a1644"
+preserve = true
 
 [[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"
