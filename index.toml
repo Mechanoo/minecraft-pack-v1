@@ -55,7 +55,7 @@ hash = "ee6b325f47c783188b20b2da734125d08af054788750dc24d832308c63680943"
 
 [[files]]
 file = "config/resourcepackoverrides.json"
-hash = "e0573ca32fbb8c0c070f04962fced6774257a3ad9375ac328f238e54c00729ac"
+hash = "595444eb0ef72a61d63f73372de6dfb280f62cc29eba3cf5e1aeb3740cd25267"
 
 [[files]]
 file = "config/sable-common.toml"
@@ -636,7 +636,7 @@ hash = "d3843201befee8409b76062f9de1482f15a916d5a457cd83b189fc98f8a4cf7b"
 
 [[files]]
 file = "mods/kabelnest-look-1.0.0.jar"
-hash = "72d978bd563646de89782e5695ab322616a911af535e5dfffc23ca195615918d"
+hash = "dda77b475075787c7a98e27026c6b393a9f5935c2f5320ceb37842f7d4e68747"
 
 [[files]]
 file = "mods/kabelnest-profiles-1.0.0.jar"
@@ -1088,17 +1088,17 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/animatronic-conductor.pw.toml"
-hash = "cc8275fe7f11c8dbbf9a7754f5191f845397b0afb8000b342cc62ffe47ef5c3d"
+hash = "e959b6bfcc8d620716b101c932a2a4f3932bd751744536de1246b0bd3cd74a03"
 metafile = true
 
 [[files]]
 file = "resourcepacks/computer-craft-recreated.pw.toml"
-hash = "81de186c008b60dc1525a9cd717a8318d8b5240b312b604a7abb3d1a29a35869"
+hash = "2ec98c70e9f9ce59149743139165acef0c1c3793f45f3b20cc1004ebfa094e98"
 metafile = true
 
 [[files]]
 file = "resourcepacks/create-sophisticated-backpacks.pw.toml"
-hash = "4a1765568ea97948d6e8a1871896bff7e980c1b63593866b4cdb330152b713d3"
+hash = "b67b96844d639732d5ad80113dc83132032f2741d41b9ddcef4020ad692ac5a7"
 metafile = true
 
 [[files]]
