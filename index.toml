@@ -6,27 +6,27 @@ hash = "5504cfdb458cf7fa559bab260554b072647e43312de244aeb3baeb76a3338fa2"
 
 [[files]]
 file = "config/fancymenu/assets/kabelnest/button.png"
-hash = "e0a1191cb460dc612bbf71795ecfe8106d5c2f510a206d02d50cc9452bf32340"
+hash = "e1120b1b1a02b3575ce71a33095aca06463df5a4411cecbe02d7af7854bbc5cf"
 
 [[files]]
 file = "config/fancymenu/assets/kabelnest/button_hover.png"
-hash = "21c97bd21139d5e160330f44a0288e2fa6f1fe02fd06b61c3973b4deb95d2f8e"
+hash = "9bc98bd3e0b9ec803161390e7c9e06227c325e2dec8e13e1f95964d0214a6d2e"
 
 [[files]]
 file = "config/fancymenu/assets/kabelnest/button_inactive.png"
-hash = "b8d28da3ea94e103c4fd12e8e4fa2a4aad6620370709aaa06ea29d67035a792b"
+hash = "3f7811b45f62bb34b931f5bb046beecd41b4f6851530bc2941df1f5ce7411e4c"
 
 [[files]]
 file = "config/fancymenu/assets/kabelnest/join.png"
-hash = "000ad089a163aacdfb15ae0559d9f4416e961a63ec2868bf94c45c4215ad52e5"
+hash = "2436afc9d789a9b0ce32e0fb866254548a57033c5272d516f011ec0379e2fc42"
 
 [[files]]
 file = "config/fancymenu/assets/kabelnest/join_hover.png"
-hash = "50f1f88ac61d0b1274f2bcba2a8e256c0156ad89ab8253acc38971003a2b76a2"
+hash = "16d8136b3038f7aeba1e9c5410332a50d37fe00df83ecb867118f88a24817c52"
 
 [[files]]
 file = "config/fancymenu/assets/kabelnest/logo.png"
-hash = "16168b6b4557ea135ff046af7fa1d8f6da6684d5b348dceb2f8638b4ba8a008a"
+hash = "5439de42918b59e1ae86bacc7b3de83301fe31eb469cbd40c36f5d54e999c0ea"
 
 [[files]]
 file = "config/fancymenu/customizablemenus.txt"
@@ -34,7 +34,7 @@ hash = "4c68ab99c906dd487952f61bf33c0635039a8bbff3f02099e3cd8272fe51b4aa"
 
 [[files]]
 file = "config/fancymenu/customization/kabelnest_title.txt"
-hash = "4cc0627560952236a82b759c4539c48a043499d3dff4ecd772d81764ca9be542"
+hash = "9267ab28fb36b9e3039ab5a5b83b6ec3191334056756df085b8fcf25b3743e3d"
 
 [[files]]
 file = "config/fancymenu/options.txt"
@@ -633,6 +633,10 @@ metafile = true
 [[files]]
 file = "mods/kabelnest-keys-1.0.0.jar"
 hash = "d3843201befee8409b76062f9de1482f15a916d5a457cd83b189fc98f8a4cf7b"
+
+[[files]]
+file = "mods/kabelnest-look-1.0.0.jar"
+hash = "72d978bd563646de89782e5695ab322616a911af535e5dfffc23ca195615918d"
 
 [[files]]
 file = "mods/kabelnest-profiles-1.0.0.jar"
