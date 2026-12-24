@@ -71,11 +71,6 @@ file = "config/vanillabackport-common.toml"
 hash = "396dd522bda275f3ad783a0a9196c52d5f7362e4b7fe4aa3c130f87c32b869d4"
 
 [[files]]
-file = "config/voxymap-client.toml"
-hash = "37cad1f50b910d62f71e7e3d5e5b2d70c4d7f3eef99ae61e4aa0237e2cd3027e"
-preserve = true
-
-[[files]]
 file = "mods/3dskinlayers.pw.toml"
 hash = "59b7575b7ba2dca0c3ecc6b073f19128c171c0dc923cea0d54f97af6ff4bfc15"
 metafile = true
@@ -632,11 +627,15 @@ metafile = true
 
 [[files]]
 file = "mods/kabelnest-keys-1.0.0.jar"
-hash = "d3843201befee8409b76062f9de1482f15a916d5a457cd83b189fc98f8a4cf7b"
+hash = "3a5dbdb76cfa2798fbb0897fa43929d2e2f8edfc4e5fa177e138a71dea5d68db"
 
 [[files]]
 file = "mods/kabelnest-look-1.0.0.jar"
 hash = "dda77b475075787c7a98e27026c6b393a9f5935c2f5320ceb37842f7d4e68747"
+
+[[files]]
+file = "mods/kabelnest-map-1.0.0.jar"
+hash = "177805111aabfbb8a663b35712d59e4692fa5fd1802dab066b0066c1c21d2121"
 
 [[files]]
 file = "mods/kabelnest-profiles-1.0.0.jar"
@@ -1004,11 +1003,6 @@ metafile = true
 [[files]]
 file = "mods/vanillabackport.pw.toml"
 hash = "0ea8ab3c8eebc336062f5e2da28c50f460fdc555913a9a66e4f27972c3a5e1ef"
-metafile = true
-
-[[files]]
-file = "mods/voxy-map.pw.toml"
-hash = "b9eb21054939eb4da06aa5d38a3c7e2859ec70fbb35a45197696e6fa3dd31b13"
 metafile = true
 
 [[files]]
