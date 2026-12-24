@@ -11,3 +11,8 @@ hash = "b214afd0fefb5253b1324e9f6668793fa296e5b44e35bf52645c1eb6db8f852fecc625e5
 [update.modrinth]
 mod-id = "zV5r3pPn"
 version = "OoBtZ9io"
+
+[option]
+optional = true
+default = true
+description = "Raised 3D layers of your skin (hat, jacket, sleeves). Off: flat skin layers."

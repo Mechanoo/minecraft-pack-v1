@@ -1,12 +1,12 @@
-name = "Kabelnest Magic"
+name = "Kabelnest Create"
 author = "Mechanoo"
-version = "1.0.0"
+version = "0.2.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "072ff4e008ce8f4df75aa537eef06bd87a7c898343d461adc3a4783370297a34"
+hash = "75ccd9b990b83af007806a3b195142fbcd9ff950e6dfd1d0b4c412ef7f1bcd4d"
 
 [versions]
 minecraft = "1.21.1"

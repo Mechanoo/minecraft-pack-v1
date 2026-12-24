@@ -11,3 +11,8 @@ hash = "777ce86b87b3f598b2681473ff2cc90dc9f632e8342c0a6421544263df42fda310567b77
 [update.modrinth]
 mod-id = "hsPB5xMD"
 version = "aUGL2knt"
+
+[option]
+optional = true
+default = true
+description = "Hotbar and hand items that move with the view. Off: the normal hotbar."

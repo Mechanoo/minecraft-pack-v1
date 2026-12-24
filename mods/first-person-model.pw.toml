@@ -11,3 +11,8 @@ hash = "518ebe25d8228275a109d10f400434c87b6ff9d66c2aff6eae5d46f6b9f385cb404a9e8d
 [update.modrinth]
 mod-id = "H5XMjpHi"
 version = "UnFqHSAN"
+
+[option]
+optional = true
+default = true
+description = "Shows your own body when you look down in first person. Off: the normal view with only your hands."

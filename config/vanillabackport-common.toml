@@ -54,10 +54,10 @@
 	farm_animal_variants = true
 	#allow wolves to have sound variants
 	wolf_sound_variants = true
-	#allow Wandering Traders to offer items from Spring to Life
-	spring_trades = true
 	#allow Camels to spawn naturally
 	camel_spawns = true
+	#allow Wandering Traders to offer items from Spring to Life
+	spring_trades = true
 	#allow Lodestones to generate in Ruined Portal loot chests
 	lodestone_loot = true
 	#global spawn chance for mob variants; use datapacks for per-variant weighting
@@ -87,24 +87,6 @@
 ["Hot as Lava"]
 	#allow Chicken jockeys to drop the Lava Chicken music disc
 	lava_chicken_music_disc = true
-
-["Chaos Cubed"]
-	#allow Sulfur Cave biomes to generate
-	has_sulfur_caves = true
-	#allow Sulfur Springs to generate in Sulfur Caves
-	has_sulfur_springs = true
-	#allow Potent Sulfur blocks to generate Geysers
-	do_geysers_erupt = true
-	#allow Sulfur Cubes to spawn in Sulfur Caves
-	has_sulfur_cubes = true
-	#allow explosive Sulfur Cube archetypes to explode
-	do_sulfur_cubes_explode = true
-	#allow damaging Sulfur Cube archetypes to deal damage
-	do_sulfur_cubes_damage = true
-	#allow Wandering Traders to offer items from Chaos Cubed
-	do_merchant_trade_chaos_cubed_contents = true
-	#allows the Bounce music disc to generate in Abandoned Mineshafts loot chests
-	has_bounce_music_disc = true
 
 ["Copper Age"]
 	#allow Copper Horse Armor to generate in loot chests
@@ -149,6 +131,24 @@
 	has_spears = true
 	#allow mounts to float while ridden
 	can_mounts_float_while_ridden = true
+
+["Chaos Cubed"]
+	#allow Sulfur Cave biomes to generate
+	has_sulfur_caves = true
+	#allow Sulfur Springs to generate in Sulfur Caves
+	has_sulfur_springs = true
+	#allow Potent Sulfur blocks to generate Geysers
+	do_geysers_erupt = true
+	#allow Sulfur Cubes to spawn in Sulfur Caves
+	has_sulfur_cubes = true
+	#allow explosive Sulfur Cube archetypes to explode
+	do_sulfur_cubes_explode = true
+	#allow damaging Sulfur Cube archetypes to deal damage
+	do_sulfur_cubes_damage = true
+	#allow Wandering Traders to offer items from Chaos Cubed
+	do_merchant_trade_chaos_cubed_contents = true
+	#allows the Bounce music disc to generate in Abandoned Mineshafts loot chests
+	has_bounce_music_disc = true
 
 ["Wilderness Bound"]
 	#allow Dappled Forest biomes to generate

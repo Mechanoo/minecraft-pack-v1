@@ -11,3 +11,8 @@ hash = "970410d5b9eeaf2f821c5656a7ccd546c3bc8f84b914e8f502e7e71d4ee1ab4f527c12e1
 [update.modrinth]
 mod-id = "qyVF9oeo"
 version = "FzWntP3D"
+
+[option]
+optional = true
+default = false
+description = "Echo and muffled sound in caves and rooms. Costs some CPU. Off: vanilla sound."

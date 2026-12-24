@@ -1,3 +1,0 @@
-# The pack pins the version, so no update messages.
-[updates]
-	doUpdateChecking = "none"

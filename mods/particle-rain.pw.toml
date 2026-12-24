@@ -11,3 +11,8 @@ hash = "46ed00ab13c5db66ed02105fa3a63bde67dcf12be5ff6810fd0c16915224f1c0db8b1099
 [update.modrinth]
 mod-id = "nrikgvxm"
 version = "fUkofi3G"
+
+[option]
+optional = true
+default = false
+description = "Rain and snow as particles. Costs FPS on weak PCs. Off: vanilla weather."
