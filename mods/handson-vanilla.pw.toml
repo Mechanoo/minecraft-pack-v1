@@ -1,0 +1,18 @@
+name = "Hands-On Vanilla"
+filename = "handson_vanilla-neoforge-1.21.1-1.5.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/vXV0SE04/versions/e0BBFXuu/handson_vanilla-neoforge-1.21.1-1.5.0.jar"
+hash-format = "sha512"
+hash = "3a291f7913cf900c207e3795d505643f88bdceac36d83ebaf49bc596d2aac8256cc6a7e66c3ed4087e93bcab6385a6cbf7ea95210613182129589a7a2bdf4b0b"
+
+[update]
+[update.modrinth]
+mod-id = "vXV0SE04"
+version = "e0BBFXuu"
+
+[option]
+optional = true
+default = true
+description = "Crafting table, furnace, anvil and more open in the world instead of a menu. Off: normal menus."

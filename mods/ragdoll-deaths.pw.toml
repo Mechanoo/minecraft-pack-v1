@@ -1,0 +1,18 @@
+name = "Ragdoll Deaths"
+filename = "Ragdoll Deaths v1.2.3 - NeoForge 1.21-1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/1eTrUOwY/versions/oRyMf8z4/Ragdoll%20Deaths%20v1.2.3%20-%20NeoForge%201.21-1.21.1.jar"
+hash-format = "sha512"
+hash = "2be173b0e5550ff3d895d7ce7049ca94922facfef5d17a478abf6b424465475df4ee4706fb2bcad259fadd4c8cb1a9583721c34474bcc4567f07c0b1b799d035"
+
+[update]
+[update.modrinth]
+mod-id = "1eTrUOwY"
+version = "oRyMf8z4"
+
+[option]
+optional = true
+default = true
+description = "Mobs fall over as ragdolls when they die. Costs some CPU. Off: vanilla death animation."

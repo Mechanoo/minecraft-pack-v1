@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/euphoria_patcher/settings.toml"
+hash = "5504cfdb458cf7fa559bab260554b072647e43312de244aeb3baeb76a3338fa2"
+
+[[files]]
 file = "config/fancymenu/assets/kabelnest/button.png"
 hash = "e0a1191cb460dc612bbf71795ecfe8106d5c2f510a206d02d50cc9452bf32340"
 
@@ -37,6 +41,10 @@ file = "config/fancymenu/options.txt"
 hash = "5c2c29ed7c2725c1b68a98f2737d1f6c5c166b4d681627076f4bc7aadbe075a4"
 
 [[files]]
+file = "config/fml.toml"
+hash = "7e79c658ce584a820859031f4b2c728bc81253f529d6fb2829a71c26fd23199d"
+
+[[files]]
 file = "config/iris.properties"
 hash = "864c433207e883dcf71ee3824c2a3ea13d69d2c43a36a79e4554f7caccf5cae3"
 preserve = true
@@ -44,6 +52,10 @@ preserve = true
 [[files]]
 file = "config/resourceful-config-web.json"
 hash = "ee6b325f47c783188b20b2da734125d08af054788750dc24d832308c63680943"
+
+[[files]]
+file = "config/resourcepackoverrides.json"
+hash = "e0573ca32fbb8c0c070f04962fced6774257a3ad9375ac328f238e54c00729ac"
 
 [[files]]
 file = "config/sable-common.toml"
@@ -71,6 +83,26 @@ metafile = true
 [[files]]
 file = "mods/advancedperipherals.pw.toml"
 hash = "73576662287c48ef64866be14445a6e8b52829a1da6e65800d0917f813206220"
+metafile = true
+
+[[files]]
+file = "mods/aero_cam_sync.pw.toml"
+hash = "74e16f19a0ba33d9dd469330da5d6d017759e7a22040797cb2e1ac82fab6b9a2"
+metafile = true
+
+[[files]]
+file = "mods/aeronautics-dyeable-components.pw.toml"
+hash = "3f866cfbaad92b14b25f4b132310c895d83e364bcd2aa2b0375796be42f99480"
+metafile = true
+
+[[files]]
+file = "mods/aeronautics-propeller-blur.pw.toml"
+hash = "706db5c0d76460c23b8e5ea9a2994a6bfee0f90fbbb1dff1aef996848f62d97f"
+metafile = true
+
+[[files]]
+file = "mods/aeronautics-wind-sound.pw.toml"
+hash = "f1313c5c7a25a9af2be9c5edcdb8b41cbd53e01e6c7c1f12dc4a8a55d68a867b"
 metafile = true
 
 [[files]]
@@ -194,6 +226,11 @@ hash = "457183ffa57dbc41080df031a87117e511b6d5fa5c488bf21bbd2c02cb0c919b"
 metafile = true
 
 [[files]]
+file = "mods/copycats-plus-aeronautics-weight.pw.toml"
+hash = "a1e68ec75524eb10a4522c27e3429a43c22861ac3c081686bd948a06bc4cfc91"
+metafile = true
+
+[[files]]
 file = "mods/copycats.pw.toml"
 hash = "b6b702e432d0a9089ab5ccbf0c83951f6afe1315822c668659b8b04e4f3b99f7"
 metafile = true
@@ -214,6 +251,26 @@ hash = "2ea431a8a539cf776e004d5f55260cbf60fa5d8e1f0a7f3059298bf59510e1c4"
 metafile = true
 
 [[files]]
+file = "mods/create-aeronautics-automated-logistics.pw.toml"
+hash = "39c088076ac598ef07bb287d525160504cb3f6aad61931a45beecd7cf4d9b7c2"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics-climbable-rope.pw.toml"
+hash = "c73ce549af38d330204d65ee56ab8967a52985bb1a91bb1b53ed9abf37a61051"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics-encased-fluid-pipes.pw.toml"
+hash = "479512c2f9a92f3149db5d118b0b9f4edb7599bca4c009224fb30694eb98b1b3"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics-gadgets-and-gizmos.pw.toml"
+hash = "ab417e28f79ef53f06751c33b5534f200f1b07ec5e48c8ccd938362d57266f0b"
+metafile = true
+
+[[files]]
 file = "mods/create-aeronautics-throwable-rope-connector.pw.toml"
 hash = "1283aeb6a6a1c29a5918929e0865f02b21a05bd082977b48bfb8c2f599e1f62b"
 metafile = true
@@ -229,8 +286,18 @@ hash = "19005d189b90d95b5b981784480f1a39bf24022535f71b9afd7175e17216a038"
 metafile = true
 
 [[files]]
+file = "mods/create-aeroworks.pw.toml"
+hash = "210419599e24212d879f58d0b3bacb74dec6d64703f49f1c547440bf7705e942"
+metafile = true
+
+[[files]]
 file = "mods/create-avionics.pw.toml"
 hash = "98ea6b2e88a7bc88533a9743e3258f98f700dc25ff92059ad6127f78fd52cee2"
+metafile = true
+
+[[files]]
+file = "mods/create-ballast.pw.toml"
+hash = "a1676d6720ff8a2427aa52eda47d2a51ae5aaaf77ac8b0635978999d0634ec75"
 metafile = true
 
 [[files]]
@@ -269,8 +336,18 @@ hash = "518c575e25233c2fa577470152e89fdd7fdec3d642355ccd48cc9ab8d03a9015"
 metafile = true
 
 [[files]]
+file = "mods/create-emf-compat-skyhook.pw.toml"
+hash = "aef81ca45d9269f5ec626e5bb0789f87ecd40bb86fdbd22095563294b12e52f7"
+metafile = true
+
+[[files]]
 file = "mods/create-enchantment-industry.pw.toml"
 hash = "9632e3a695f69473d879e285e46007fd5037cb5abc8db02a8bec79689864d0fc"
+metafile = true
+
+[[files]]
+file = "mods/create-frapple.pw.toml"
+hash = "ad32e17c5e2639bba0ac4a23911a3a3fde65d7f4c6143a57991fc6866d6edd7e"
 metafile = true
 
 [[files]]
@@ -279,13 +356,28 @@ hash = "b028aeebf88933f28dacce4c50452b0926ae5fde11a44d6a0947722fa3cf5f09"
 metafile = true
 
 [[files]]
+file = "mods/create-propulsion-simulated.pw.toml"
+hash = "b577c9af1b50462a1a6ac81c41dc31812df51fafeccfe7a60a8fedf5fe302fba"
+metafile = true
+
+[[files]]
 file = "mods/create-rns.pw.toml"
 hash = "eda98b54aa329bb3f99671a839dd221b310d15c1fd68649a64a8ccd8eb5f279f"
 metafile = true
 
 [[files]]
+file = "mods/create-simulated-additions.pw.toml"
+hash = "269fd9857766e196a16c976e9c0b37210d4508573263a8302c4f1b058bccecd3"
+metafile = true
+
+[[files]]
 file = "mods/create-stuff-additions.pw.toml"
 hash = "2c28a5659c4087f347294560056d3cf81a92e0392d183316f8a0b5e058a8bde8"
+metafile = true
+
+[[files]]
+file = "mods/create-tracks-plus.pw.toml"
+hash = "b5d7bf5c707e49e0ad5f266fc440ad6bdfeb86c2774e9b3574ea17c35d33082d"
 metafile = true
 
 [[files]]
@@ -339,6 +431,11 @@ hash = "5df8e50162827efd3b2285f1cc5559ffa9fab3cefcb10583fa2fcbaed73f1d72"
 metafile = true
 
 [[files]]
+file = "mods/drive-by-wire-sable.pw.toml"
+hash = "dfcf0ef42d5dc33213781ebd3bc2c5e0debd9bb6540006d9941a02906fb33601"
+metafile = true
+
+[[files]]
 file = "mods/dynamic-fps.pw.toml"
 hash = "ae6fd52d8bdcbeca5bbe6db840f22f92c1928fe0fda22017b19612b9b00a245a"
 metafile = true
@@ -351,6 +448,16 @@ metafile = true
 [[files]]
 file = "mods/emf-compat-core.pw.toml"
 hash = "02da0e08e5e62158b20f6c613562a273d5561d0e55340885049d4d09d701b94e"
+metafile = true
+
+[[files]]
+file = "mods/emf-compat-exposure.pw.toml"
+hash = "40bd70ef234f70655782ed708628201cad23680e5daf7bd09a83294511401da5"
+metafile = true
+
+[[files]]
+file = "mods/emf-compat-supplementaries.pw.toml"
+hash = "527ebe16d52b7628cb074b81be394d98c062b0081ff19ea59fa15cb1e0944118"
 metafile = true
 
 [[files]]
@@ -376,6 +483,11 @@ metafile = true
 [[files]]
 file = "mods/entitytexturefeatures.pw.toml"
 hash = "b5407b55aaf6beaa5d999680e6728d3bbcc08243692820b7da69cc3ee6a31af0"
+metafile = true
+
+[[files]]
+file = "mods/euphoria-patches.pw.toml"
+hash = "041674b7b42be0e3dfed5759bd162a4ab1f4a2fa9a9216ef7057c459d856faa4"
 metafile = true
 
 [[files]]
@@ -429,6 +541,11 @@ hash = "6d937e4bbf525c3d446fb1fc37cc9909a5a5cbecbd4f4451872bf94dbc06d986"
 metafile = true
 
 [[files]]
+file = "mods/fwa.pw.toml"
+hash = "da89d8fbbb4eb5b27b34d38e2b00f2793eaf1cc7405fbcfca956d3cdd1846cdd"
+metafile = true
+
+[[files]]
 file = "mods/fzzy-config.pw.toml"
 hash = "f2849c357f9c82d017ff71c6d5e91ac8e51d6b0f2de9e7ae8d95bfb81759cd63"
 metafile = true
@@ -454,6 +571,11 @@ hash = "7a0c766563884c8ff6f340c7392fd1b11ee51f4394036b481650a852660ccb46"
 metafile = true
 
 [[files]]
+file = "mods/handson-vanilla.pw.toml"
+hash = "00a6f60b57019f6f157e2d434a477b474b72d6113827686a886960484ebdbf3a"
+metafile = true
+
+[[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "4601b9be31b6e131dca8a148c974d015444bcac7c82fcb66fbd8751a67933a5d"
 metafile = true
@@ -471,6 +593,11 @@ metafile = true
 [[files]]
 file = "mods/immersive-paintings.pw.toml"
 hash = "1724d65ad67f1201ecb5814c495eb4d4d69e4dd446d6ce18d9249379ee5e8581"
+metafile = true
+
+[[files]]
+file = "mods/iris-veil-compat.pw.toml"
+hash = "a485506e10aa312fe8786763a5a26a406ff3240541ecbdb7d4777d2efa1ceb40"
 metafile = true
 
 [[files]]
@@ -666,6 +793,11 @@ hash = "152769b5dfbb92a836634e315898b23b6a555c60b6f05ddf38c00085f2b784f6"
 metafile = true
 
 [[files]]
+file = "mods/punchy-fpa.pw.toml"
+hash = "1c9de3634fcc4d31b6bcbc50de28d841c34f26d0d4f2b32de4aa492642cebebc"
+metafile = true
+
+[[files]]
 file = "mods/puzzles-lib.pw.toml"
 hash = "d465abcc806c0d4fdeefb6a5e774cca4fff0ffd27d7c75954ab4688f4c9eaf05"
 metafile = true
@@ -676,8 +808,18 @@ hash = "c87ca66f278b39e1b17840411f8a7365519d4843e445f88c1f0c1cf97e57f1d7"
 metafile = true
 
 [[files]]
+file = "mods/ragdoll-deaths.pw.toml"
+hash = "07995f415a9460ecb46c4a0688c71eba063d52ed9ec473b40fa3468ff3d4a593"
+metafile = true
+
+[[files]]
 file = "mods/reeses-sodium-options.pw.toml"
 hash = "48a99b61df2a0b57c1cc34cd06a3abcefcb01dad07a8c441c55e05b2e719a849"
+metafile = true
+
+[[files]]
+file = "mods/resource-pack-overrides.pw.toml"
+hash = "b8101dca20d054277d99e75b43dd8db44dea64a761d2ab69fdda9f6d59d9e6f1"
 metafile = true
 
 [[files]]
@@ -703,6 +845,11 @@ metafile = true
 [[files]]
 file = "mods/sable-cleanup.pw.toml"
 hash = "4af6d85f4b2030e6e5edec34d65cf490a8c82f9d46631546bd5cb18c4ea16b6a"
+metafile = true
+
+[[files]]
+file = "mods/sable-ragdolls.pw.toml"
+hash = "b3ed49355ebdaebfecc279916f873901b57ee9f10e8b7a50c3a46d41ce28df96"
 metafile = true
 
 [[files]]
@@ -791,6 +938,11 @@ hash = "993b4e4970e1a5ef2fe7c6712212f57a84dcf8b31d4b6863540b6395c4f9ce09"
 metafile = true
 
 [[files]]
+file = "mods/spawn-animations.pw.toml"
+hash = "70622202f6ee49c85ef77cba9dc75eae58aa190427e3586ab906d58f76e69454"
+metafile = true
+
+[[files]]
 file = "mods/ssrd.pw.toml"
 hash = "e9729222b509d513cd3270b8c59a5f257432647f06651b4d94825e1738a845a3"
 metafile = true
@@ -831,6 +983,11 @@ hash = "7ad2f79116328f1651d94c8cda9340881430d847f31fd7ca87b601bca34be002"
 metafile = true
 
 [[files]]
+file = "mods/swinging-lanterns.pw.toml"
+hash = "769e66f42c6bffc13bb5b481e0c777043fbcc452a9970af2a1f4d8ade9439bc8"
+metafile = true
+
+[[files]]
 file = "mods/tfmg-community-edition.pw.toml"
 hash = "af4ae1e5cb9f0bd5da10888fd605b5829bc57d426fa3276730c12a881bf0a287"
 metafile = true
@@ -853,6 +1010,11 @@ metafile = true
 [[files]]
 file = "mods/voxy.pw.toml"
 hash = "1b15aa249e728fe7af88899bfa08ca4a7a629b0f440750138f74a9b36c607292"
+metafile = true
+
+[[files]]
+file = "mods/wavey-capes.pw.toml"
+hash = "9b0d5d5b7c3b34d6f27fba5c73035b8b3bf60675e37774b583d02ae30f91ecc4"
 metafile = true
 
 [[files]]
@@ -921,6 +1083,91 @@ hash = "9854b699d5a067c46ac99b1dedeeb529bff3fc18dd079e29b438c4cbf9725f68"
 metafile = true
 
 [[files]]
+file = "resourcepacks/animatronic-conductor.pw.toml"
+hash = "cc8275fe7f11c8dbbf9a7754f5191f845397b0afb8000b342cc62ffe47ef5c3d"
+metafile = true
+
+[[files]]
+file = "resourcepacks/computer-craft-recreated.pw.toml"
+hash = "81de186c008b60dc1525a9cd717a8318d8b5240b312b604a7abb3d1a29a35869"
+metafile = true
+
+[[files]]
+file = "resourcepacks/create-sophisticated-backpacks.pw.toml"
+hash = "4a1765568ea97948d6e8a1871896bff7e980c1b63593866b4cdb330152b713d3"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fa-player-extension.pw.toml"
+hash = "fe9047879bb68c73b468d7bf33f652a8dd5039aa795c52f1f36eacde8d346ffe"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fresh-animations-extensions.pw.toml"
+hash = "8067bff42643c9f0c4530a28dc19f201112141fcac11125ee3a50f67e8ff81ed"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fresh-animations.pw.toml"
+hash = "22f153467bdf80c83360039ba233756d3795acccdeec271d4efe5a981865f612"
+metafile = true
+
+[[files]]
 file = "servers.dat"
 hash = "f9027ccd60b2d08f9311e4bbe57ac1b5f5f9a8cc5927c74515e1f63bef40357b"
 preserve = true
+
+[[files]]
+file = "shaderpacks/ComplementaryReimagined_r5.10.1 + EuphoriaPatches_1.11.7.txt"
+hash = "62f5738341a7f53f1e559a3dd9824c94626d02b702cbedef0b6cb89d230bd614"
+preserve = true
+
+[[files]]
+file = "shaderpacks/ComplementaryReimagined_r5.10.1.zip.txt"
+hash = "62f5738341a7f53f1e559a3dd9824c94626d02b702cbedef0b6cb89d230bd614"
+preserve = true
+
+[[files]]
+file = "shaderpacks/ComplementaryUnbound_r5.10.1 + EuphoriaPatches_1.11.7.txt"
+hash = "62f5738341a7f53f1e559a3dd9824c94626d02b702cbedef0b6cb89d230bd614"
+preserve = true
+
+[[files]]
+file = "shaderpacks/ComplementaryUnbound_r5.10.1.zip.txt"
+hash = "62f5738341a7f53f1e559a3dd9824c94626d02b702cbedef0b6cb89d230bd614"
+preserve = true
+
+[[files]]
+file = "shaderpacks/complementary-reimagined.pw.toml"
+hash = "49a78441f92ca290d17cbbb288c96e058f5cf34950b459eef79f92d002d7b80a"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-unbound.pw.toml"
+hash = "9367acc0c715d432bc3b99329cddf1f576046b4787679e5c9fcad99614585c5c"
+metafile = true
+
+[[files]]
+file = "shaderpacks/i-like-vanilla.pw.toml"
+hash = "48c08db0619a6acef520439c96e96240d4920a07b93d8355678aded35f4417fb"
+metafile = true
+
+[[files]]
+file = "shaderpacks/mellow.pw.toml"
+hash = "61d64fa9d3d8ff6e03630a4e5358c1517afc66c074e868d7d9ab1e2c8c7dd7c8"
+metafile = true
+
+[[files]]
+file = "shaderpacks/photon-shader.pw.toml"
+hash = "1e4109987a9d4b0bab4302601e08b365b0e3d5b3a39b14b7134f8655c29a6bcc"
+metafile = true
+
+[[files]]
+file = "shaderpacks/solas-shader.pw.toml"
+hash = "dd65f06a03b8f4cb4a176530e49b39680df915d49e60375882a5870659759691"
+metafile = true
+
+[[files]]
+file = "shaderpacks/super-duper-vanilla.pw.toml"
+hash = "11c9cf13ce20ae3302adad3929611bada16038e2ff669134c0c25ffeb7e50216"
+metafile = true

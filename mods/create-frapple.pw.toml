@@ -1,0 +1,13 @@
+name = "Create: Frapple"
+filename = "create_frapple-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8XM5FvKQ/versions/ZcKgSfya/create_frapple-1.1.0.jar"
+hash-format = "sha512"
+hash = "5640316e25a52a913da2b9bfc2e8afa3524d0689433ad72d1c03eee972c63b5ac396585645fc0d6ebbe1c5df595778d78f0ad887b425ad63330b0252590c351b"
+
+[update]
+[update.modrinth]
+mod-id = "8XM5FvKQ"
+version = "ZcKgSfya"

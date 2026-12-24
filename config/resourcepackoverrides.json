@@ -1,0 +1,44 @@
+{
+  "schema_version": "1",
+  "failed_reloads_per_session": 5,
+  "default_packs": [
+    "file/CreateSophBackpacks.zip",
+    "file/AnimatronicConductor 3.1.zip",
+    "file/Computer Craft Recreated v1.3.zip",
+    "file/FA+Player-v1.1.zip",
+    "file/FA+All_Extensions-v1.10.3.zip",
+    "file/FreshAnimations_v1.11.2_1.20+.zip"
+  ],
+  "pack_overrides": {
+    "file/CreateSophBackpacks.zip": {
+      "required": true,
+      "default_position": "TOP",
+      "force_compatible": true
+    },
+    "file/AnimatronicConductor 3.1.zip": {
+      "required": true,
+      "default_position": "TOP",
+      "force_compatible": true
+    },
+    "file/Computer Craft Recreated v1.3.zip": {
+      "required": true,
+      "default_position": "TOP",
+      "force_compatible": true
+    },
+    "file/FA+Player-v1.1.zip": {
+      "required": true,
+      "default_position": "TOP",
+      "force_compatible": true
+    },
+    "file/FA+All_Extensions-v1.10.3.zip": {
+      "required": true,
+      "default_position": "TOP",
+      "force_compatible": true
+    },
+    "file/FreshAnimations_v1.11.2_1.20+.zip": {
+      "required": true,
+      "default_position": "TOP",
+      "force_compatible": true
+    }
+  }
+}

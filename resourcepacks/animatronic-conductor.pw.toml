@@ -1,0 +1,13 @@
+name = "Create: Animatronic Conductor"
+filename = "AnimatronicConductor 3.1.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/JZJHjd0b/versions/9y0uWmEW/AnimatronicConductor%203.1.zip"
+hash-format = "sha512"
+hash = "08eb8cc71061cd5dc47a95d7209462794af74fdd1eb587066fd8d0c59d26cef391aea7491277ecf3013b792ae6b3b4610ff0023b38e389e5a182a7c3cb469144"
+
+[update]
+[update.modrinth]
+mod-id = "JZJHjd0b"
+version = "9y0uWmEW"
