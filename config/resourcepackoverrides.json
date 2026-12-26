@@ -2,9 +2,9 @@
   "schema_version": "1",
   "failed_reloads_per_session": 5,
   "default_packs": [
-    "file/FA+Player-v1.1.zip",
-    "file/FA+All_Extensions-v1.10.3.zip",
-    "file/FreshAnimations_v1.11.2_1.20+.zip"
+    "file/Kabelnest Fresh Animations v1.11.2.zip",
+    "file/Kabelnest FA All Extensions v1.10.3.zip",
+    "file/Kabelnest FA Player v1.1.zip"
   ],
   "pack_overrides": {
     "file/Kabelnest CreateSophBackpacks.zip": {
@@ -25,19 +25,19 @@
       "fixed_position": true,
       "force_compatible": true
     },
-    "file/FA+Player-v1.1.zip": {
+    "file/Kabelnest Fresh Animations v1.11.2.zip": {
       "required": true,
-      "default_position": "TOP",
+      "default_position": "BOTTOM",
       "force_compatible": true
     },
-    "file/FA+All_Extensions-v1.10.3.zip": {
+    "file/Kabelnest FA All Extensions v1.10.3.zip": {
       "required": true,
-      "default_position": "TOP",
+      "default_position": "BOTTOM",
       "force_compatible": true
     },
-    "file/FreshAnimations_v1.11.2_1.20+.zip": {
+    "file/Kabelnest FA Player v1.1.zip": {
       "required": true,
-      "default_position": "TOP",
+      "default_position": "BOTTOM",
       "force_compatible": true
     }
   }

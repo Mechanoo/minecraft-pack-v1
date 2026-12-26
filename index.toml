@@ -50,12 +50,16 @@ hash = "864c433207e883dcf71ee3824c2a3ea13d69d2c43a36a79e4554f7caccf5cae3"
 preserve = true
 
 [[files]]
+file = "config/particlerain/particles.json"
+hash = "251df8f753d208d1ecefdf6c7b8348edea617fc92dba5a2d377f6502538b900f"
+
+[[files]]
 file = "config/resourceful-config-web.json"
 hash = "ee6b325f47c783188b20b2da734125d08af054788750dc24d832308c63680943"
 
 [[files]]
 file = "config/resourcepackoverrides.json"
-hash = "595444eb0ef72a61d63f73372de6dfb280f62cc29eba3cf5e1aeb3740cd25267"
+hash = "f70a9a080aa7d0da40c55dc2292faf4b33e6707ac94a2ad402e7362c2bcde6ce"
 
 [[files]]
 file = "config/sable-common.toml"
@@ -631,7 +635,7 @@ hash = "3a5dbdb76cfa2798fbb0897fa43929d2e2f8edfc4e5fa177e138a71dea5d68db"
 
 [[files]]
 file = "mods/kabelnest-look-1.0.0.jar"
-hash = "dda77b475075787c7a98e27026c6b393a9f5935c2f5320ceb37842f7d4e68747"
+hash = "9b3d341cad9a3cea2e88a7172bfd90040c963a1e17790078ab3a9576165facc2"
 
 [[files]]
 file = "mods/kabelnest-map-1.0.0.jar"
@@ -1097,17 +1101,17 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/fa-player-extension.pw.toml"
-hash = "fe9047879bb68c73b468d7bf33f652a8dd5039aa795c52f1f36eacde8d346ffe"
+hash = "60e1bf91b65b9b424c09e923841ef7fd122a6c794d226ca17337dc5720b38625"
 metafile = true
 
 [[files]]
 file = "resourcepacks/fresh-animations-extensions.pw.toml"
-hash = "8067bff42643c9f0c4530a28dc19f201112141fcac11125ee3a50f67e8ff81ed"
+hash = "1a812635ac83ca67d97cf59a98a057e6778638804b588a75e64d68ac5eeef42d"
 metafile = true
 
 [[files]]
 file = "resourcepacks/fresh-animations.pw.toml"
-hash = "22f153467bdf80c83360039ba233756d3795acccdeec271d4efe5a981865f612"
+hash = "bab3ee18e484f5c5b6594d5071d355485d548b359184faba339cc7bc8b5b8c81"
 metafile = true
 
 [[files]]
