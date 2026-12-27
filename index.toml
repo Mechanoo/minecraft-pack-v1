@@ -45,6 +45,11 @@ file = "config/fml.toml"
 hash = "7e79c658ce584a820859031f4b2c728bc81253f529d6fb2829a71c26fd23199d"
 
 [[files]]
+file = "config/fwa.json"
+hash = "9473662412a8617c798cb6a248859325a72e19653414106178601d4fc0c9a91d"
+preserve = true
+
+[[files]]
 file = "config/iris.properties"
 hash = "864c433207e883dcf71ee3824c2a3ea13d69d2c43a36a79e4554f7caccf5cae3"
 preserve = true
