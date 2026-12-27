@@ -1,13 +1,13 @@
 name = "Pym"
-filename = "pym-0.8.6.jar"
+filename = "pym-0.8.7.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/UcroN4fZ/versions/vjBJqDoE/pym-0.8.6.jar"
+url = "https://cdn.modrinth.com/data/UcroN4fZ/versions/EIED8zlc/pym-0.8.7.jar"
 hash-format = "sha512"
-hash = "493106d18ca2af1e6203688a0156f5dd18dc0721a06300a5de0c6ad81a4b28be6382a512dd03b71a6a7c9dde6a5e1dfc573dcff913943fa903077ed0c69bde28"
+hash = "cff30bfff46b58b332cab26873e833965938ac971d64c1b9c5dd7b8f8bcaa903580457a8ea21d34ea7ea8f74a31f6762ece39438c003dfaf7df2ef7a28bfc715"
 
 [update]
 [update.modrinth]
 mod-id = "UcroN4fZ"
-version = "vjBJqDoE"
+version = "EIED8zlc"

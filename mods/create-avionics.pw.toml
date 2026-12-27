@@ -1,13 +1,13 @@
 name = "Create: Avionics — ComputerCraft for Aeronautics"
-filename = "create_avionics-neoforge-1.21.1-0.8.0.jar"
+filename = "create_avionics-neoforge-1.21.1-0.8.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/h4nsLvjf/versions/zed37dry/create_avionics-neoforge-1.21.1-0.8.0.jar"
+url = "https://cdn.modrinth.com/data/h4nsLvjf/versions/QTGboHDn/create_avionics-neoforge-1.21.1-0.8.3.jar"
 hash-format = "sha512"
-hash = "95ee07d980f1832f68559a9b9f5099c5c3f14d305e9d53d8c7a73caa9757a5d2e486e07264a7c4012c898d1b4f97910388a3e5e0b865c988b627719feded8206"
+hash = "ea927ffec8b7df941ce566eacd82050547629c8ebe7f9c153cf121cc6882e14ed7db0948df2d607010c42038f4a1dca08cf929e48e5bc342c44adb653c7aa9e5"
 
 [update]
 [update.modrinth]
 mod-id = "h4nsLvjf"
-version = "zed37dry"
+version = "QTGboHDn"

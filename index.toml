@@ -303,7 +303,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-avionics.pw.toml"
-hash = "98ea6b2e88a7bc88533a9743e3258f98f700dc25ff92059ad6127f78fd52cee2"
+hash = "ff65012d212ed62438981a6117d1aa65a34e4695d7d6d658be80bfef3f979869"
 metafile = true
 
 [[files]]
@@ -333,7 +333,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-deco.pw.toml"
-hash = "67a405e6307f900d168deaa954a4309c3b44a6025e4efd7b8e774b6f9d3a69cd"
+hash = "3f767e8bd0f5b73838dfdb902737992e3ea0130e2c49fe4849438a3817980b31"
 metafile = true
 
 [[files]]
@@ -363,7 +363,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-pocket-sized.pw.toml"
-hash = "b028aeebf88933f28dacce4c50452b0926ae5fde11a44d6a0947722fa3cf5f09"
+hash = "40fb2df8a072b5bb77a5c350a3af9ee180e4561b9968accf125c7713b2cc7525"
 metafile = true
 
 [[files]]
@@ -812,6 +812,11 @@ hash = "152769b5dfbb92a836634e315898b23b6a555c60b6f05ddf38c00085f2b784f6"
 metafile = true
 
 [[files]]
+file = "mods/power-grid.pw.toml"
+hash = "22cf5579fbc67af2ac84358af3c390c6235fabd6cd6cc3828021349b588f4bdb"
+metafile = true
+
+[[files]]
 file = "mods/punchy-fpa.pw.toml"
 hash = "1c9de3634fcc4d31b6bcbc50de28d841c34f26d0d4f2b32de4aa492642cebebc"
 metafile = true
@@ -823,7 +828,7 @@ metafile = true
 
 [[files]]
 file = "mods/pym.pw.toml"
-hash = "c87ca66f278b39e1b17840411f8a7365519d4843e445f88c1f0c1cf97e57f1d7"
+hash = "0a102b8249570d0e77b836a241f907721acda6b0ff13f73ef4b09026025e0725"
 metafile = true
 
 [[files]]
@@ -963,7 +968,7 @@ metafile = true
 
 [[files]]
 file = "mods/ssrd.pw.toml"
-hash = "e9729222b509d513cd3270b8c59a5f257432647f06651b4d94825e1738a845a3"
+hash = "95d17691e0f204a163e0735ee82542359037a14a2d540a722007c9afc70cfc57"
 metafile = true
 
 [[files]]
