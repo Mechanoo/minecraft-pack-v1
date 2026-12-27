@@ -1,0 +1,18 @@
+name = "Fresh Animations x Vanilla Backport Compat"
+filename = "Kabelnest FA VanillaBackport Compat v2.0.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/iIkVpCnq/versions/AHje62IR/FreshAnimations_VB_Compat.zip"
+hash-format = "sha512"
+hash = "c852b06710b569cfa3e5dd4d48feb2aedee8f6b2c15c24f4d83fbe2b4bdc4c5c57646650d0d8c72e51c9c2a2db07090766cad39b841fb6733ff6b8ff47f2f139"
+
+[update]
+[update.modrinth]
+mod-id = "iIkVpCnq"
+version = "AHje62IR"
+
+[option]
+optional = true
+default = true
+description = "Cold and warm cows, pigs and chickens move like the others. Without Fresh Animations, switch this off too."

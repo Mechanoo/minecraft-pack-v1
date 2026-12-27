@@ -46,8 +46,11 @@ hash = "7e79c658ce584a820859031f4b2c728bc81253f529d6fb2829a71c26fd23199d"
 
 [[files]]
 file = "config/fwa.json"
-hash = "9473662412a8617c798cb6a248859325a72e19653414106178601d4fc0c9a91d"
-preserve = true
+hash = "15014e0c68fc95157164ed3918be8839f05dc7009bd05700983b59e50cba9025"
+
+[[files]]
+file = "config/handson_vanilla-animations.properties"
+hash = "b1adeeec391694037e8c08273bc5fcf4b6d98aa2085fc99a84093148d901bacc"
 
 [[files]]
 file = "config/iris.properties"
@@ -59,12 +62,16 @@ file = "config/particlerain/particles.json"
 hash = "251df8f753d208d1ecefdf6c7b8348edea617fc92dba5a2d377f6502538b900f"
 
 [[files]]
+file = "config/ragdolldeaths.json"
+hash = "0c797627625e4a7736dfb544f0fc4be7cb521a2f5869ac6ec0d6eb70aacdcd2d"
+
+[[files]]
 file = "config/resourceful-config-web.json"
 hash = "ee6b325f47c783188b20b2da734125d08af054788750dc24d832308c63680943"
 
 [[files]]
 file = "config/resourcepackoverrides.json"
-hash = "f70a9a080aa7d0da40c55dc2292faf4b33e6707ac94a2ad402e7362c2bcde6ce"
+hash = "5edc411733dbe5a32dd1900ca3e16379305409249c20e504d08ba20bbd85a719"
 
 [[files]]
 file = "config/sable-common.toml"
@@ -640,7 +647,7 @@ hash = "3a5dbdb76cfa2798fbb0897fa43929d2e2f8edfc4e5fa177e138a71dea5d68db"
 
 [[files]]
 file = "mods/kabelnest-look-1.0.0.jar"
-hash = "9b3d341cad9a3cea2e88a7172bfd90040c963a1e17790078ab3a9576165facc2"
+hash = "e3b98264d6fc4cc68a442662cfd09a71a627350921f9b3d99f23a3d16bfa380b"
 
 [[files]]
 file = "mods/kabelnest-map-1.0.0.jar"
@@ -1112,6 +1119,11 @@ metafile = true
 [[files]]
 file = "resourcepacks/fresh-animations-extensions.pw.toml"
 hash = "1a812635ac83ca67d97cf59a98a057e6778638804b588a75e64d68ac5eeef42d"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fresh-animations-vanilla-backport-compat.pw.toml"
+hash = "d5ea9898ecea80b5aa1a8e900c82cf2caee46da278c8047028900bc7ed5f40f0"
 metafile = true
 
 [[files]]

@@ -3,6 +3,7 @@
   "failed_reloads_per_session": 5,
   "default_packs": [
     "file/Kabelnest Fresh Animations v1.11.2.zip",
+    "file/Kabelnest FA VanillaBackport Compat v2.0.zip",
     "file/Kabelnest FA All Extensions v1.10.3.zip",
     "file/Kabelnest FA Player v1.1.zip"
   ],
@@ -36,6 +37,11 @@
       "force_compatible": true
     },
     "file/Kabelnest FA Player v1.1.zip": {
+      "required": true,
+      "default_position": "BOTTOM",
+      "force_compatible": true
+    },
+    "file/Kabelnest FA VanillaBackport Compat v2.0.zip": {
       "required": true,
       "default_position": "BOTTOM",
       "force_compatible": true
