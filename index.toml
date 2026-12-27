@@ -697,6 +697,11 @@ hash = "c0611d8448bc043f372a008a435e14aa238ba8fca52fd1d79634424576ea9e12"
 metafile = true
 
 [[files]]
+file = "mods/loconautics.pw.toml"
+hash = "113b53a939d630325f12958db4bf45e8bb15b04b508a585ec51e60a34f3ff195"
+metafile = true
+
+[[files]]
 file = "mods/lod-server-support.pw.toml"
 hash = "fc731b6126659e8f6b5325b589af6ec33936b78a97c56f2d175572a05aae33ff"
 metafile = true
@@ -1029,6 +1034,11 @@ metafile = true
 [[files]]
 file = "mods/voxy.pw.toml"
 hash = "1b15aa249e728fe7af88899bfa08ca4a7a629b0f440750138f74a9b36c607292"
+metafile = true
+
+[[files]]
+file = "mods/vs-hose-connectors.pw.toml"
+hash = "0050721a61ee8df8a9fa9b887e29d917911d41393a7022d2a90c3ea7c6073231"
 metafile = true
 
 [[files]]
