@@ -15,4 +15,4 @@ version = "UdhuOSin"
 [option]
 optional = true
 default = false
-description = "New first person hand animations. Use it INSTEAD of First-person Model. Off: vanilla hands."
+description = "New first person hand animations. Off: vanilla hands."

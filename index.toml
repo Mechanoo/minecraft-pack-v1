@@ -567,11 +567,6 @@ hash = "73360e397134d238ee8fd21d33fd7f9275e9441f74f8f1b6ed92278877c0b9f1"
 metafile = true
 
 [[files]]
-file = "mods/first-person-model.pw.toml"
-hash = "a055001b4111bd7101aa0db4069a3a7464b886bcb61a6973d44147d937125b51"
-metafile = true
-
-[[files]]
 file = "mods/flerovium.pw.toml"
 hash = "20513e4a2c2606a25599ed98ee7d10147ce1c795449729472cb80d2ba755327d"
 metafile = true
@@ -863,7 +858,7 @@ metafile = true
 
 [[files]]
 file = "mods/punchy-fpa.pw.toml"
-hash = "1c9de3634fcc4d31b6bcbc50de28d841c34f26d0d4f2b32de4aa492642cebebc"
+hash = "d8e546f2b226711fd8638a77939f4ad4b9623d061352615713b0aa52d887b296"
 metafile = true
 
 [[files]]
