@@ -147,6 +147,16 @@ hash = "f54cf71372645810ce22b0ba68e706139565437150e4cfd22bde4c14606099c4"
 metafile = true
 
 [[files]]
+file = "mods/axiom-server.pw.toml"
+hash = "0e2ab4b52ec26d7a697a0f96ec2b29863b4b467f644cc16d0f16777038d1cfd3"
+metafile = true
+
+[[files]]
+file = "mods/axiom.pw.toml"
+hash = "60549996e2dea556ed318505ea71b6d5ca1f3239fbfaed14278b0c7efaa09f86"
+metafile = true
+
+[[files]]
 file = "mods/azimuth-api.pw.toml"
 hash = "a14aa30b199bcc4fb3b382327be7cabb22ce03d8e780f68c3b8307136f0589d7"
 metafile = true
@@ -244,6 +254,16 @@ metafile = true
 [[files]]
 file = "mods/configurable.pw.toml"
 hash = "dcd40eb17aefa2335e200f44114967260f5b5bc3dbae4e426c19dabcc89a6019"
+metafile = true
+
+[[files]]
+file = "mods/connector-server.pw.toml"
+hash = "01bc76f51f4f292863196ee1d87266c8ad30ba35a86eee11c4bc1563d4071f23"
+metafile = true
+
+[[files]]
+file = "mods/connector.pw.toml"
+hash = "9346663225b50928cc352ee349fc873313f59b6dac535ad7690b857a5c071fde"
 metafile = true
 
 [[files]]
@@ -558,7 +578,7 @@ metafile = true
 
 [[files]]
 file = "mods/forgified-fabric-api.pw.toml"
-hash = "0aa7d07cd287890eabee0a1d0e998f2bf320f67c30a74d6756ef3791c52967c8"
+hash = "981e52e1c4a97465921342f556cced335c6c75cdb050e9fc528d52cf4ff88b79"
 metafile = true
 
 [[files]]
