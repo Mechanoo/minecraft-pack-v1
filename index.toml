@@ -412,6 +412,11 @@ hash = "40fb2df8a072b5bb77a5c350a3af9ee180e4561b9968accf125c7713b2cc7525"
 metafile = true
 
 [[files]]
+file = "mods/create-power-loader.pw.toml"
+hash = "d1a7402cc94a8a857d380f68bb9a19d8981a2b3223068a53d9054e97232f4167"
+metafile = true
+
+[[files]]
 file = "mods/create-propulsion-simulated.pw.toml"
 hash = "b577c9af1b50462a1a6ac81c41dc31812df51fafeccfe7a60a8fedf5fe302fba"
 metafile = true
@@ -909,6 +914,11 @@ metafile = true
 [[files]]
 file = "mods/sable-cleanup.pw.toml"
 hash = "4af6d85f4b2030e6e5edec34d65cf490a8c82f9d46631546bd5cb18c4ea16b6a"
+metafile = true
+
+[[files]]
+file = "mods/sable-power-loader-compat.pw.toml"
+hash = "ff6242a2e4c23e2978ebb2293b9cc94b8c999a190b8b44dbdce40f485ed5d4e1"
 metafile = true
 
 [[files]]
