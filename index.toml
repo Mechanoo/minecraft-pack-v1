@@ -177,11 +177,6 @@ hash = "eb0c1e82baced061d551f83b4be1c9996029d8b6571eca5390bc0eca96b9f7a6"
 metafile = true
 
 [[files]]
-file = "mods/better-village.pw.toml"
-hash = "e86098eaa2e7d9ae6602787711615a5c6ec7ecddd3dc36acbd36c2532ee95757"
-metafile = true
-
-[[files]]
 file = "mods/bits-n-tracks-ce.pw.toml"
 hash = "119c8c1e38cdc052fbfb2e209f6d6c401f7814549cfb478250bd1727f2824d40"
 metafile = true
@@ -542,6 +537,11 @@ hash = "b5407b55aaf6beaa5d999680e6728d3bbcc08243692820b7da69cc3ee6a31af0"
 metafile = true
 
 [[files]]
+file = "mods/epic-structures-villages.pw.toml"
+hash = "fcb7d60d605bfe1e697149d42e6fc4fe9bf6b7ab004cdd8ee41b4ecdc71dcfe0"
+metafile = true
+
+[[files]]
 file = "mods/euphoria-patches.pw.toml"
 hash = "041674b7b42be0e3dfed5759bd162a4ab1f4a2fa9a9216ef7057c459d856faa4"
 metafile = true
@@ -744,6 +744,11 @@ metafile = true
 [[files]]
 file = "mods/lod-server-support.pw.toml"
 hash = "fc731b6126659e8f6b5325b589af6ec33936b78a97c56f2d175572a05aae33ff"
+metafile = true
+
+[[files]]
+file = "mods/lukis-grand-capitals.pw.toml"
+hash = "50f7f64902b0f92941b7c846b20c67efecefd676bfa11045a5dd2dc46f1851af"
 metafile = true
 
 [[files]]
@@ -1024,6 +1029,11 @@ metafile = true
 [[files]]
 file = "mods/steam-n-rails-neoforge.pw.toml"
 hash = "60d6921ec70b1c098fcfbf0254022b7a9a3a859635e6857fd6dc64c12381aeac"
+metafile = true
+
+[[files]]
+file = "mods/still-life.pw.toml"
+hash = "5a00d3de6498d2d351773e23579b709c652b461d56663ad8e1c431041d351b44"
 metafile = true
 
 [[files]]
